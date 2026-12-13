@@ -32,7 +32,7 @@ development:
 home:
   title: GerminaR
   description: Indices and Graphics for Assess Seed Germination Process
-  url: https://flavjack.github.io/GerminaR/
+  url: https://flozanoisla.github.io/GerminaR/
   links:
   - text: More apps
     href: https://inkaverse.com/
@@ -53,10 +53,10 @@ navbar:
       href: articles/introduction.html
     github:
       icon: fab fa-github fa-lg
-      href: https://github.com/flavjack/germinar/
+      href: https://github.com/flozanoisla/germinar/
     sponsor:
       icon: fas fa-heart fa-lg
-      href: https://github.com/sponsors/Flavjack
+      href: https://github.com/sponsors/flozanoisla
     reference:
       text: "Functions"
       icon: fa-file-code fa-lg
