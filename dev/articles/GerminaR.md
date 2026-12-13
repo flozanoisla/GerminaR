@@ -4,7 +4,7 @@ GerminaR is a platform base in open source package to calculate and
 graphic the main germination indices in R. GerminaR include a web
 application called “GerminQuant for R” for interactive analysis.
 
-[![GerminaR](https://flavjack.github.io/GerminaR/reference/figures/logo.png "R cran")](https://CRAN.R-project.org/package=GerminaR)
+[![GerminaR](https://flozanoisla.github.io/GerminaR/reference/figures/logo.png "R cran")](https://CRAN.R-project.org/package=GerminaR)
 GerminaR
 
 [![GerminaR](https://pkgdown.r-lib.org/reference/figures/logo.png "GerminaR")](https://germinar.inkaverse.com/)

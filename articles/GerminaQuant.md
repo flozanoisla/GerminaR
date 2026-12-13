@@ -13,7 +13,7 @@ statistical analysis and easy way to plot the results.
 Demo
 
 [![GerminaQuant for
-R](http://flavjack.github.io/GerminaR/img/GerminaQuant.png "GerminaQuant")](https://inkaverse.shinyapps.io/germinaquant/)
+R](http://flozanoisla.github.io/GerminaR/img/GerminaQuant.png "GerminaQuant")](https://inkaverse-germinaquant.share.connect.posit.cloud/)
 GerminaQuant
 
 ## App modules
@@ -40,7 +40,7 @@ germination process. {.table .caption-top}
 ### Fieldbook
 
 When you have your fieldbook, you can access to the app [GerminaQuant
-for R](https://inkaverse.shinyapps.io/germinaquant/) and go “Fieldbook”
+for R](https://inkaverse-germinaquant.share.connect.posit.cloud/) and go “Fieldbook”
 tab.
 
 ![](files/impdt.png)

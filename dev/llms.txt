@@ -15,13 +15,13 @@ install.packages("GerminaR")
 ```
 
 And the development version from
-[GitHub](https://github.com/flavjack/GerminaR) with:
+[GitHub](https://github.com/flozanoisla/GerminaR) with:
 
 ``` r
 
 if (!require("remotes"))
   install.packages("remotes")
-remotes::install_github("Flavjack/GerminaR")
+remotes::install_github("flozanoisla/GerminaR")
 ```
 
 ## GerminaQuant app
@@ -41,7 +41,7 @@ GerminaR::GerminaQuant(dependencies = TRUE)
 
 After install the package and the app dependencies you can access to the
 app through the Addins list in Rstudio, or in the following link in the
-internet <https://inkaverse.shinyapps.io/germinaquant/>
+internet <https://inkaverse-germinaquant.share.connect.posit.cloud/>
 
 ## Citation
 
