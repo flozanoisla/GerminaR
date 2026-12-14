@@ -1,3 +1,5 @@
+# GerminaR (development version)
+
 # GerminaR 2.1.8
 
 - `ger_intime()` gains a `cumulative` argument for data recorded as cumulative counts; GerminaQuant passes it from the "Cumulative" option. Previously cumulative data were summed again and germination could exceed 100%.
