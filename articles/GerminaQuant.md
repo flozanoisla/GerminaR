@@ -40,8 +40,8 @@ germination process. {.table .caption-top}
 ### Fieldbook
 
 When you have your fieldbook, you can access to the app [GerminaQuant
-for R](https://inkaverse-germinaquant.share.connect.posit.cloud/) and go
-“Fieldbook” tab.
+for R](https://inkaverse-germinaquant.share.connect.posit.cloud/) and go “Fieldbook”
+tab.
 
 ![](files/impdt.png)
 

@@ -2,6 +2,8 @@
 
 ## GerminaR (development version)
 
+## GerminaR 2.1.8
+
 - [`ger_intime()`](http://germinar.inkaverse.com/dev/reference/ger_intime.md)
   gains a `cumulative` argument for data recorded as cumulative counts;
   GerminaQuant passes it from the “Cumulative” option. Previously

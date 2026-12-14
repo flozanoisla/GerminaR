@@ -6,14 +6,7 @@ germination by days.
 ## Usage
 
 ``` r
-ger_intime(
-  Factor,
-  SeedN,
-  evalName,
-  method = "percentage",
-  cumulative = FALSE,
-  data
-)
+ger_intime(Factor, SeedN, evalName, method = "percentage", data)
 ```
 
 ## Arguments
@@ -33,11 +26,6 @@ ger_intime(
 - method:
 
   Type of cumulative germination. "percentage" or "relative"
-
-- cumulative:
-
-  Type of data collection: `FALSE` if the evaluations are counts per
-  period, `TRUE` if they are already cumulative counts.
 
 - data:
 
