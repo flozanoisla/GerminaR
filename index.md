@@ -9,27 +9,35 @@ called “GerminQuant for R” for interactive analysis.
 You can install the released version of GerminaR from
 [CRAN](https://cran.r-project.org/package=GerminaR) with:
 
-\
-[`install.packages`](https://rdrr.io/r/utils/install.packages.html)`(``"GerminaR"``)`
+``` r
+
+install.packages("GerminaR")
+```
 
 And the development version from
 [GitHub](https://github.com/flozanoisla/GerminaR) with:
 
-\
-`if`` ``(``!`[`require`](https://rdrr.io/r/base/library.html)`(`[`"remotes"`](https://remotes.r-lib.org)`)``)`\
-`  `[`install.packages`](https://rdrr.io/r/utils/install.packages.html)`(``"remotes"``)`\
-`remotes``::``install_github``(``"flozanoisla/GerminaR"``)`
+``` r
+
+if (!require("remotes"))
+  install.packages("remotes")
+remotes::install_github("flozanoisla/GerminaR")
+```
 
 ## GerminaQuant app
 
-\
-`GerminaR``::`[`GerminaQuant`](http://germinar.inkaverse.com/reference/GerminaQuant.md)`(``)`
+``` r
+
+GerminaR::GerminaQuant()
+```
 
 If is the first time running the app you should install the app
 dependencies, including the following argument:
 
-\
-`GerminaR``::`[`GerminaQuant`](http://germinar.inkaverse.com/reference/GerminaQuant.md)`(``dependencies ``=`` ``TRUE``)`
+``` r
+
+GerminaR::GerminaQuant(dependencies = TRUE)
+```
 
 After install the package and the app dependencies you can access to the
 app through the Addins list in Rstudio, or in the following link in the
